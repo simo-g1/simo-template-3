@@ -104,7 +104,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
       if (!userValid || !emailValid || !phoneValid) {
         e.preventDefault();
-        window.alert("هناك بيانات غير صحيحة، تم منع الإرسال.")
+        console.log("هناك بيانات غير صحيحة، تم منع الإرسال.");
+      } else {
+        console.log("البيانات صحيحة تماماً!");
       }
     };
   }
